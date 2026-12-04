@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+  <rect x="150" y="30" width="460" height="340" rx="16" fill="#0B6079"/>
+  <rect x="150" y="30" width="460" height="340" rx="16" fill="none" stroke="#0C3850" stroke-width="3"/>
+  <text x="380" y="72" text-anchor="middle" font-size="21" fill="#FFFFFF" font-weight="700">ARDUINO UNO</text>
+  <text x="380" y="96" text-anchor="middle" font-size="13" fill="#E8F4F8">a small programmable computer — a microcontroller</text>
+  <!-- USB -->
+  <rect x="176" y="130" width="86" height="64" rx="6" fill="#F5F5F5" stroke="#0C3850" stroke-width="2"/>
+  <text x="219" y="226" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="600">USB</text>
+  <text x="219" y="244" text-anchor="middle" font-size="11.5" fill="#E8F4F8">uploads your code</text>
+  <!-- Reset -->
+  <circle cx="560" cy="140" r="17" fill="#C0392B" stroke="#0C3850" stroke-width="2"/>
+  <text x="560" y="182" text-anchor="middle" font-size="12" fill="#FFFFFF" font-weight="600">RESET button</text>
+  <!-- Chip -->
+  <rect x="300" y="140" width="150" height="52" rx="6" fill="#1A1A1A"/>
+  <text x="375" y="163" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600">THE BRAIN</text>
+  <text x="375" y="181" text-anchor="middle" font-size="11" fill="#E8F4F8">microcontroller chip</text>
+  <!-- Digital pins -->
+  <rect x="176" y="286" width="408" height="30" fill="#1A1A1A"/>
+  <text x="380" y="276" text-anchor="middle" font-size="13.5" fill="#FFFFFF" font-weight="600">DIGITAL pins 0–13 — switch things on and off (pins marked ~ can fade and dim)</text>
+  <!-- Analog + power -->
+  <rect x="176" y="330" width="196" height="26" fill="#1A1A1A"/>
+  <rect x="388" y="330" width="196" height="26" fill="#1A1A1A"/>
+  <text x="274" y="326" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600">ANALOG IN A0–A5 — read sensors</text>
+  <text x="486" y="326" text-anchor="middle" font-size="12.5" fill="#FFFFFF" font-weight="600">POWER — 3.3V, 5V and GND</text>
+</svg>

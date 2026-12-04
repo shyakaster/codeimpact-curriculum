@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+  <rect x="8" y="8" width="272" height="236" rx="14" fill="#E8F4F8" stroke="#0B6079" stroke-width="2"/>
+  <rect x="314" y="8" width="272" height="236" rx="14" fill="#E8F4F8" stroke="#0B6079" stroke-width="2"/>
+  <rect x="620" y="8" width="272" height="236" rx="14" fill="#E8F4F8" stroke="#0B6079" stroke-width="2"/>
+  <text x="144" y="42" text-anchor="middle" font-size="19" fill="#0B6079" font-weight="700">VOLTAGE</text>
+  <text x="450" y="42" text-anchor="middle" font-size="19" fill="#0B6079" font-weight="700">CURRENT</text>
+  <text x="756" y="42" text-anchor="middle" font-size="19" fill="#0B6079" font-weight="700">RESISTANCE</text>
+  <text x="144" y="66" text-anchor="middle" font-size="13.5" fill="#1A1A1A">is like water pressure</text>
+  <text x="450" y="66" text-anchor="middle" font-size="13.5" fill="#1A1A1A">is like the flow of water</text>
+  <text x="756" y="66" text-anchor="middle" font-size="13.5" fill="#1A1A1A">is like a narrow pipe</text>
+  <!-- Tank -->
+  <rect x="84" y="86" width="120" height="86" fill="none" stroke="#0C3850" stroke-width="3"/>
+  <rect x="84" y="118" width="120" height="54" fill="#0B6079" opacity="0.55"/>
+  <line x1="204" y1="150" x2="238" y2="150" stroke="#0C3850" stroke-width="5"/>
+  <path d="M 238 150 q 10 16 -2 30" fill="none" stroke="#0B6079" stroke-width="3"/>
+  <text x="144" y="206" text-anchor="middle" font-size="13.5" fill="#1A1A1A">A higher tank pushes</text>
+  <text x="144" y="226" text-anchor="middle" font-size="13.5" fill="#1A1A1A">the water harder</text>
+  <!-- Flowing pipe -->
+  <rect x="344" y="118" width="212" height="34" fill="#0B6079" opacity="0.55"/>
+  <rect x="344" y="118" width="212" height="34" fill="none" stroke="#0C3850" stroke-width="3"/>
+  <path d="M 366 135 h 34 M 424 135 h 34 M 482 135 h 34" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M 396 127 l 10 8 l -10 8 M 454 127 l 10 8 l -10 8 M 512 127 l 10 8 l -10 8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="450" y="206" text-anchor="middle" font-size="13.5" fill="#1A1A1A">How much water flows</text>
+  <text x="450" y="226" text-anchor="middle" font-size="13.5" fill="#1A1A1A">past a point each second</text>
+  <!-- Narrow pipe -->
+  <path d="M 650 118 h 66 l 14 10 v 14 l -14 10 h -66 z" fill="#0B6079" opacity="0.55"/>
+  <path d="M 812 118 h -66 l -14 10 v 14 l 14 10 h 66 z" fill="#0B6079" opacity="0.55"/>
+  <path d="M 650 118 h 66 l 14 10 v 14 l -14 10 h -66 M 812 118 h -66 l -14 10 v 14 l 14 10 h 66" fill="none" stroke="#0C3850" stroke-width="3"/>
+  <path d="M 736 135 h 40" stroke="#E67E22" stroke-width="4"/>
+  <text x="756" y="206" text-anchor="middle" font-size="13.5" fill="#1A1A1A">A narrower pipe lets</text>
+  <text x="756" y="226" text-anchor="middle" font-size="13.5" fill="#1A1A1A">less water through</text>
+</svg>
