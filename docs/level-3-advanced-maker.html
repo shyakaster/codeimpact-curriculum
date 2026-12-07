@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Level 3 — Advanced Maker | Code Impact Curriculum</title>
+<meta name="description" content="The Code Impact curriculum for parents: what your child learns in Level 1 Fundamentals, Level 2 Arduino Builder and Level 3 Advanced Maker, session by session.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand">Code Impact</p>
+    <p class="tagline">Empowering Young Minds Through Technology</p>
+  </div>
+</header>
+<nav class="site-nav" aria-label="Curriculum">
+  <div class="wrap">
+    <ul><li><a href="index.html">Home</a></li><li><a href="level-1-fundamentals.html">Level 1 Fundamentals</a></li><li><a href="level-2-arduino-builder.html">Level 2 Arduino Builder</a></li><li><a href="level-3-advanced-maker.html" class="active" aria-current="page">Level 3 Advanced Maker</a></li><li><a href="project-rubrics.html">Project Rubrics</a></li></ul>
+  </div>
+</nav>
+<main class="wrap content">
+<h1>Level 3 — Advanced Maker</h1><nav aria-label="On this page" class="toc"><h2>On this page</h2><ul><li><a href="#week-1-advanced-displays-7-segment-shift-registers-rgb-matrices">Week 1 — Advanced Displays: 7-Segment, Shift Registers &amp; RGB Matrices</a></li><li class="toc-sub"><a href="#knowledge-check">Knowledge Check</a></li><li><a href="#week-2-motion-proximity-alarm-systems">Week 2 — Motion, Proximity &amp; Alarm Systems</a></li><li class="toc-sub"><a href="#knowledge-check-2">Knowledge Check</a></li><li><a href="#week-3-access-control-keypad-rfid-smart-lock-systems">Week 3 — Access Control: Keypad, RFID &amp; Smart Lock Systems</a></li><li class="toc-sub"><a href="#knowledge-check-3">Knowledge Check</a></li><li><a href="#week-4-advanced-build-week-at-the-national-ict-innovation-hub">Week 4 — Advanced Build Week at the National ICT Innovation Hub</a></li><li><a href="#the-build-week-projects">The Build Week projects</a></li><li class="toc-sub"><a href="#knowledge-check-4">Knowledge Check</a></li><li><a href="#how-projects-are-judged">How projects are judged</a></li></ul></nav>
+<p><strong>Ages 12+ · For learners with the Level 2 (Arduino Builder) certificate · 4 weeks · 12 sessions</strong>
+<em>Weeks 1–3: live online sessions · Week 4: in-person Build Week at the National ICT Innovation Hub, Nakawa</em></p>
+<p>Advanced Maker is the most advanced level of the Code Impact journey. Your child takes everything from Fundamentals (components) and Arduino Builder (programming) and channels it into <strong>sophisticated, real-world systems</strong> — the kind genuinely installed in homes, offices and schools.</p>
+<p>The level has three big themes: <strong>advanced displays</strong> (7-segment counters, shift registers and RGB light matrices), <strong>detection and alarms</strong> (motion, distance and laser trip wires), and <strong>access control</strong> (keypad passwords and RFID card entry — the technology behind hotel key cards and office door systems). It ends with the ultimate challenge on offer: building an Arduino from its individual chips.</p>
+<p><strong>By the end of Advanced Maker, your child will be able to:</strong></p>
+<ul>
+<li>Drive 7-segment displays to show numbers and countdown timers</li>
+<li>Use a shift register chip to control many outputs from just a few Arduino pins</li>
+<li>Create colour patterns and animations on an RGB LED matrix</li>
+<li>Detect human presence with a PIR motion sensor and trigger security responses</li>
+<li>Measure distance with an ultrasonic sensor and build proximity alarms and tracking systems</li>
+<li>Build a laser trip wire alarm</li>
+<li>Programme a 4×4 keypad for password-based access control</li>
+<li>Read RFID cards and key fobs and check them against an authorised list</li>
+<li>Combine keypad, RFID, a servo lock and a screen into one complete access control system</li>
+<li>Understand the chip at the heart of the Arduino — and assemble a bare-bones Arduino themselves</li>
+</ul>
+<hr/>
+<h2 id="week-1-advanced-displays-7-segment-shift-registers-rgb-matrices">Week 1 — Advanced Displays: 7-Segment, Shift Registers &amp; RGB Matrices</h2>
+<p><strong>What your child will learn and build:</strong> Displays get serious. Your child wires a 7-segment display (the number display on clocks and scoreboards) and writes the code that forms each digit themselves — no shortcuts. Then they meet the shift register, a clever chip that controls 8 outputs using only 3 Arduino pins, and finish the week lighting up an 8×8 RGB matrix: 64 coloured LEDs making patterns, scrolling messages and a rainbow chase.</p>
+<p><strong>Learning objectives — your child will learn to:</strong>
+<img alt="A 7-segment display lit up on a breadboard" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/7-segment-display.jpg"/></p>
+<p><em>Photo: RetroEditor, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:LED_7_Segment_Display.jpg">Wikimedia Commons</a></em></p>
+<p><img alt="A 74HC595 shift register chip — 8 outputs from 3 pins" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/shift-register.jpg"/></p>
+<p><em>Photo: Towel401, public domain, via <a href="https://commons.wikimedia.org/wiki/File:74HC595.jpg">Wikimedia Commons</a></em></p>
+<p><img alt="An 8x8 LED matrix module" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/rgb-led-matrix.jpg"/></p>
+<p><em>Photo: oomlout, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:8x8_Bicolour_LED_Matrix.jpg">Wikimedia Commons</a></em></p>
+<ul>
+<li>Explain how a 7-segment display forms digits from seven individual segments</li>
+<li>Wire a display to the Arduino and write a lookup table that maps digits to segment patterns</li>
+<li>Build a countdown timer and an electronic die on the display</li>
+<li>Explain how a shift register expands the Arduino's outputs, and send data to one</li>
+<li>Control a bar graph and a 7-segment display through the shift register, freeing up pins</li>
+<li>Explain how an RGB LED matrix works and how rapid scanning makes all its LEDs appear lit at once</li>
+<li>Programme colour sequences, patterns and animations on the matrix</li>
+<li>Work fluently with binary numbers to encode patterns</li>
+</ul>
+<p><strong>Sessions at a glance:</strong></p>
+<ul>
+<li><strong>Session 1 — 7-Segment Displays: Counting Without a Library:</strong> wiring the display, the segment code table, countdown timer and electronic die.</li>
+<li><strong>Session 2 — The Shift Register: Expanding Arduino Output Pins:</strong> 8 outputs from 3 pins, binary counting across LEDs, and a challenge to chain two chips for 16 outputs.</li>
+<li><strong>Session 3 — RGB LED Matrix: Colour Patterns &amp; Light Shows:</strong> solid colours, checkerboards, scrolling messages and the rainbow chase.</li>
+</ul>
+<h3 id="knowledge-check">Knowledge Check</h3>
+<p><strong>Q1. A shift register lets the Arduino control 8 outputs using only how many Arduino pins?</strong>
+- A) 1
+- B) 2
+- C) 3
+- D) 8</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — Correct — just 3 pins (data, clock and latch) can run 8 outputs. That is why shift registers are known as pin-savers!</p>
+</details>
+<p><strong>Q2. How does a 7-segment display show all the different digits?</strong>
+- A) It has a tiny television screen inside
+- B) It lights different combinations of its seven segments
+- C) It spins a wheel of printed numbers
+- D) It uses seven different colours of light</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Exactly! Each digit is a pattern — light the right combination of segments and you can form any number from 0 to 9. You even wrote the lookup table yourself this week.</p>
+</details>
+<p><strong>Q3. If you chain two shift registers together, how many outputs can you control?</strong>
+- A) 8
+- B) 10
+- C) 16
+- D) 24</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — Well done — every extra shift register adds 8 more outputs, so two chips give you 16, all from the same 3 Arduino pins.</p>
+</details>
+<p><strong>Q4. An LED matrix lights its LEDs in very fast turns, yet the whole picture looks steady and complete. Why?</strong>
+- A) The LEDs never actually turn off
+- B) Our eyes blend the rapid scanning into a steady image
+- C) The matrix remembers the picture by itself
+- D) It uses special slow LEDs</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — That's it! The scanning happens so quickly that your eyes cannot catch the flicker — all 64 LEDs appear to be lit at once.</p>
+</details>
+<h2 id="week-2-motion-proximity-alarm-systems">Week 2 — Motion, Proximity &amp; Alarm Systems</h2>
+<p><strong>What your child will learn and build:</strong> The core of any security system: detecting people and responding. Your child tunes a PIR motion sensor, measures distance with sound using an ultrasonic sensor, and builds a laser trip wire — break the beam and the alarm fires. They also learn a professional coding technique, organising their alarm into clear states (armed, triggered, cooling down) so it behaves reliably, and finish by combining all three sensors into one integrated alarm panel with an arm/disarm button.</p>
+<p><strong>Learning objectives — your child will learn to:</strong>
+<img alt="An HC-SR04 ultrasonic sensor — it measures distance with sound" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/ultrasonic-sensor.jpg"/></p>
+<p><em>Photo: SparkFun, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:SparkFun_HC-SR04_Ultrasonic-Sensor_13959-01a.jpg">Wikimedia Commons</a></em></p>
+<p><img alt="A mini laser diode module, used for the trip wire alarm" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/laser-module.jpg"/></p>
+<p><em>Photo: Suyash Dwivedi, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:5mW_Mini_Laser_Diode_Module_01.jpg">Wikimedia Commons</a></em></p>
+<p><img alt="An LDR light sensor — it detects the laser beam breaking" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/ldr-light-sensor.jpg"/></p>
+<p><em>Photo: Nevit Dilmen, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:LDR_1480405_6_7_HDR_Enhancer_1.jpg">Wikimedia Commons</a></em></p>
+<ul>
+<li>Explain how a PIR sensor detects a moving person's heat signature</li>
+<li>Tune a PIR sensor's sensitivity and timing</li>
+<li>Build a motion-activated alarm with armed, triggered and cooldown states — without the programme freezing</li>
+<li>Calculate distance from an ultrasonic sensor's echo timing</li>
+<li>Build a proximity alarm that triggers at a set distance</li>
+<li>Build a laser trip wire alarm using a laser and a light sensor</li>
+<li>Combine several sensors into one system with logical rules for when the alarm sounds</li>
+<li>Organise growing code into named functions, and add a master arm/disarm button with sound feedback</li>
+</ul>
+<p><strong>Sessions at a glance:</strong></p>
+<ul>
+<li><strong>Session 4 — PIR Motion Sensor: Detecting Human Presence:</strong> how PIR works, tuning it, and a state-based motion alarm with a status display.</li>
+<li><strong>Session 5 — Ultrasonic Sensor &amp; Laser Trip Wire:</strong> a live distance meter, a proximity alarm, a servo sentry that turns towards movement, and the laser trip wire.</li>
+<li><strong>Session 6 — Alarm System Integration &amp; Code Architecture:</strong> all sensors in one panel, beep codes for arm and disarm, and an entry-delay countdown.</li>
+</ul>
+<h3 id="knowledge-check-2">Knowledge Check</h3>
+<p><strong>Q1. How does an ultrasonic sensor measure the distance to an object?</strong>
+- A) It stretches out a tiny tape measure
+- B) It times how long its sound pulse takes to bounce back
+- C) It measures how loud the echo sounds
+- D) It shines a laser at the object</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Correct! The sensor works out distance from the echo's travel time. It is the same trick bats use to “see” in the dark.</p>
+</details>
+<p><strong>Q2. In a laser trip wire alarm, what detects that the beam has been broken?</strong>
+- A) A light sensor that watches the beam
+- B) A sound sensor listening for the laser
+- C) The laser module itself
+- D) A camera above the door</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — Exactly — the light sensor stares at the laser spot all the time. When someone crosses the beam, the light level suddenly drops and the alarm knows.</p>
+</details>
+<p><strong>Q3. Why do we organise an alarm programme into states such as ARMED, TRIGGERED and COOLDOWN?</strong>
+- A) To make the code as long as possible
+- B) So the alarm always knows what it should be doing and behaves reliably, without freezing
+- C) To use up more of the Arduino's memory
+- D) States are only there to look neat</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Well done! States keep your system organised — the programme always knows its current job, so it never freezes and never misses an intruder.</p>
+</details>
+<p><strong>Q4. How does a PIR sensor notice a person entering a room?</strong>
+- A) It hears their footsteps
+- B) It feels the floor vibrate
+- C) It detects the person's infrared heat signature moving
+- D) It watches for shadows</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — Right again! Your body gives off infrared heat, and the PIR watches for that heat pattern changing as you move — the same sensor you first met in Level 2, now tuned like a professional.</p>
+</details>
+<h2 id="week-3-access-control-keypad-rfid-smart-lock-systems">Week 3 — Access Control: Keypad, RFID &amp; Smart Lock Systems</h2>
+<p><strong>What your child will learn and build:</strong> The final piece of a real security system: proving who you are. Your child programmes a keypad lock with a secret password, attempt counting and a lockout after three wrong tries — then adds RFID, tapping cards and key fobs to grant or deny entry. The week's challenge combines both: a <strong>dual-factor lock</strong> that opens only when a valid card is scanned <em>and</em> the correct code is entered — the physical version of the two-factor security used by banks. Teams then choose their Build Week project and complete their circuit plan and code outline.</p>
+<p><strong>Learning objectives — your child will learn to:</strong>
+<img alt="A 4x4 membrane keypad for password entry" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/4x4-keypad.jpg"/></p>
+<p><em>Photo: Goga504, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Keypad_arduino.jpg">Wikimedia Commons</a></em></p>
+<p><img alt="An RFID-RC522 reader module — tap a card to check who it is" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/rfid-reader.jpg"/></p>
+<p><em>Photo: Giacomo Alessandroni, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:RFID-RC522_photo.jpg">Wikimedia Commons</a></em></p>
+<ul>
+<li>Explain how a keypad's rows and columns detect which key was pressed</li>
+<li>Use the Keypad library to build a password entry system with masked entry on a screen</li>
+<li>Add a change-password function and a lockout after repeated wrong attempts</li>
+<li>Explain how RFID works — cards powered by the reader's radio field, no battery needed</li>
+<li>Wire an RFID reader and read a card's unique ID</li>
+<li>Build card-based access that checks IDs against an authorised list, with clear granted/denied feedback</li>
+<li>Build a dual-factor system combining card and code</li>
+<li>Produce a complete circuit plan and code outline for their Build Week project, with a first simulated prototype</li>
+</ul>
+<p><strong>Sessions at a glance:</strong></p>
+<ul>
+<li><strong>Session 7 — The 4×4 Keypad: Password Entry &amp; Access Logic:</strong> the keypad lock, masked password entry, and the three-strikes lockout.</li>
+<li><strong>Session 8 — RFID: Contactless Smart Card Access:</strong> scanning card IDs, single and multi-card access lists, and the dual-factor challenge.</li>
+<li><strong>Session 9 — Project Briefing, Circuit Planning &amp; Group Formation:</strong> the mega-review quiz, project showcase, team formation, circuit diagrams and code planning.</li>
+</ul>
+<h3 id="knowledge-check-3">Knowledge Check</h3>
+<p><strong>Q1. How does a 4×4 keypad know exactly which key you pressed?</strong>
+- A) Every key has its own separate wire to the Arduino
+- B) Each key connects one row to one column, and the Arduino scans the rows and columns to find the crossing
+- C) It has a tiny camera watching your finger
+- D) The keys all weigh different amounts</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Correct! Sixteen keys need only eight pins, because every key lives at the crossing of one row and one column — clever scanning does the rest.</p>
+</details>
+<p><strong>Q2. Where does an RFID card get the power it needs to answer the reader?</strong>
+- A) From a small battery hidden inside the card
+- B) From the reader's radio field
+- C) From the Arduino's USB cable
+- D) It does not need any power at all</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Amazing but true — the reader's radio waves give the card just enough energy to wake up and reply with its unique ID. No battery needed!</p>
+</details>
+<p><strong>Q3. Your keypad lock locks out after three wrong password attempts. Why is that a good security feature?</strong>
+- A) It makes the lock work faster
+- B) It stops an attacker guessing the code by trying over and over again
+- C) It saves the battery
+- D) It makes the warning beep louder</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Exactly — a lockout means a guesser gets only three tries before the system shuts them out. Real phones and banking apps protect you in the same way.</p>
+</details>
+<p><strong>Q4. What makes the dual-factor lock stronger than a lock that uses only an RFID card?</strong>
+- A) It checks the card twice
+- B) It needs two different proofs of identity: a valid card AND the correct code
+- C) It has a much louder alarm
+- D) It uses a bigger servo motor</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Spot on! Something you have (the card) plus something you know (the code) — that is the same two-factor idea banks use to keep accounts safe.</p>
+</details>
+<h2 id="week-4-advanced-build-week-at-the-national-ict-innovation-hub">Week 4 — Advanced Build Week at the National ICT Innovation Hub</h2>
+<p><strong>What your child will learn and build:</strong> Three intensive days turning plans into a polished, working system. Your child wires their circuit module by module (testing each part before combining them — the professional way), merges their code into one programme, debugs the inevitable integration gremlins with mentor support, builds the enclosure, and rehearses. On the final day they present a genuinely impressive system to family and the wider Code Impact community, field technical questions from the instructors, and graduate with the Level 3 Completion Certificate.</p>
+<p><strong>Sessions at a glance:</strong></p>
+<ul>
+<li><strong>Day 10 — Systems Integration &amp; Library Setup:</strong> installing and testing all software libraries, staged wiring, and testing each module on its own.</li>
+<li><strong>Day 11 — Code Integration, Debugging &amp; Final Assembly:</strong> one unified programme, integration debugging, enclosure building and a full end-to-end system test.</li>
+<li><strong>Day 12 — Project Presentations &amp; Graduation:</strong> live demonstrations, code walkthroughs, technical Q&amp;A, and the Level 3 certificate ceremony.</li>
+</ul>
+<h2 id="the-build-week-projects">The Build Week projects</h2>
+<p>Each team selects one of these eight projects (all adapted from the <em>Arduino Project Handbook</em>):</p>
+<ol>
+<li><strong>Electronic Combination Lock</strong> — the correct keypad sequence turns a servo to unlock; three wrong tries trigger a lockout.</li>
+<li><strong>RFID Smart Door Entry</strong> — tap a card and the door knows who you are; unknown cards are turned away.</li>
+<li><strong>Dual-Factor Security Lock</strong> — card <em>and</em> code, because one layer is never enough. The most secure project in the level.</li>
+<li><strong>PIR + Ultrasonic Intruder Alarm</strong> — two sensors, one alarm panel, with keypad arm/disarm.</li>
+<li><strong>Laser Security Perimeter Alarm</strong> — three laser beams guard a corridor; break one and the system names the zone.</li>
+<li><strong>Servo Sentry Tracking System</strong> — it detects movement, then turns to follow it.</li>
+<li><strong>Rainbow LED Art Display</strong> — a programmable wall of light, including a Ugandan flag design.</li>
+<li><strong>Build Your Own Arduino (capstone)</strong> — your child doesn't use the board; they <em>build</em> the board, assembling an Arduino from its bare microcontroller chip and supporting components.</li>
+</ol>
+<h3 id="knowledge-check-4">Knowledge Check</h3>
+<p><strong>Q1. During Build Week, why do we wire and test one module at a time before combining everything?</strong>
+- A) It uses less wire
+- B) A fault is much easier to find in one small part than in the whole finished system
+- C) It makes the enclosure lighter
+- D) The Arduino refuses to work any other way</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — That's the professional way! Test each part while the system is small, and integration becomes a matter of small fixes instead of one big mystery fault.</p>
+</details>
+<p><strong>Q2. What is the best plan for the final day of Build Week?</strong>
+- A) Present first, then finish building afterwards
+- B) Finish and test the whole system, rehearse the presentation, then present
+- C) Write the code while the audience watches
+- D) Skip testing to save time for decorating</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Correct — a fully tested system and a rehearsed team make presentation day feel easy. Never let the audience be your first test!</p>
+</details>
+<p><strong>Q3. In the Advanced Maker showcase, which of these is one of the six things your project is judged on?</strong>
+- A) How expensive your components were
+- B) Security analysis — spotting a weakness in your own system and proposing a fix
+- C) How fast you can type code
+- D) The colour of your enclosure</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Exactly! Thinking like a security expert about your own system is one of the six Advanced Maker criteria — you can see all six on the Project Rubrics page.</p>
+</details>
+<p><strong>Q4. What do you receive when you complete Advanced Maker?</strong>
+- A) The Level 3 Completion Certificate
+- B) A free Arduino to take home
+- C) A gold medal
+- D) Nothing — the level just ends</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — That's right — the Level 3 Completion Certificate, awarded at the graduation ceremony after your final presentation. It marks the end of the full Code Impact journey — congratulations, Advanced Maker!</p>
+</details>
+<h2 id="how-projects-are-judged">How projects are judged</h2>
+<p>Advanced Maker presentations are assessed on six criteria — including how reliable the system is across repeated tests, and whether your child can spot a weakness in their own security system and propose a fix. See the <a href="project-rubrics.html">Project Rubrics</a> page for the full scoring guide.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a class="cta" href="https://codeimpact.co">Explore programmes at codeimpact.co</a></p>
+    <p>Questions? Message us on WhatsApp: <a href="https://wa.me/256747785964">+256 747 785964</a></p>
+    <p class="fine">Code Impact — Empowering Young Minds Through Technology</p>
+  </div>
+</footer>
+</body>
+</html>

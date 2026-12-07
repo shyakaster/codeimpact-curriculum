@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Level 2 — Arduino Builder | Code Impact Curriculum</title>
+<meta name="description" content="The Code Impact curriculum for parents: what your child learns in Level 1 Fundamentals, Level 2 Arduino Builder and Level 3 Advanced Maker, session by session.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand">Code Impact</p>
+    <p class="tagline">Empowering Young Minds Through Technology</p>
+  </div>
+</header>
+<nav class="site-nav" aria-label="Curriculum">
+  <div class="wrap">
+    <ul><li><a href="index.html">Home</a></li><li><a href="level-1-fundamentals.html">Level 1 Fundamentals</a></li><li><a href="level-2-arduino-builder.html" class="active" aria-current="page">Level 2 Arduino Builder</a></li><li><a href="level-3-advanced-maker.html">Level 3 Advanced Maker</a></li><li><a href="project-rubrics.html">Project Rubrics</a></li></ul>
+  </div>
+</nav>
+<main class="wrap content">
+<h1>Level 2 — Arduino Builder</h1><nav aria-label="On this page" class="toc"><h2>On this page</h2><ul><li><a href="#week-1-recap-binary-hex-and-meeting-the-arduino">Week 1 — Recap, Binary &amp; Hex, and Meeting the Arduino</a></li><li class="toc-sub"><a href="#knowledge-check">Knowledge Check</a></li><li><a href="#week-2-block-programming-fundamentals">Week 2 — Block Programming Fundamentals</a></li><li class="toc-sub"><a href="#knowledge-check-2">Knowledge Check</a></li><li><a href="#week-3-sensors-actuators-sound-motion-temperature">Week 3 — Sensors &amp; Actuators: Sound, Motion &amp; Temperature</a></li><li class="toc-sub"><a href="#knowledge-check-3">Knowledge Check</a></li><li><a href="#week-4-build-week-at-the-national-ict-innovation-hub">Week 4 — Build Week at the National ICT Innovation Hub</a></li><li><a href="#the-build-week-projects">The Build Week projects</a></li><li class="toc-sub"><a href="#knowledge-check-4">Knowledge Check</a></li><li><a href="#how-projects-are-judged">How projects are judged</a></li></ul></nav>
+<p><strong>Ages 10+ · For learners with the Level 1 (Fundamentals) certificate · 4 weeks · 12 sessions</strong>
+<em>Weeks 1–3: live online sessions · Week 4: in-person Build Week at the National ICT Innovation Hub, Nakawa</em></p>
+<p>In Fundamentals, your child built circuits by hand — wires and components doing fixed jobs. In Arduino Builder, they add the most powerful ingredient yet: <strong>a programmable brain</strong>. Your child will meet the <strong>Arduino Uno</strong>, a small computer called a microcontroller, and learn to tell their circuits what to do using block-based programming in TinkerCAD — the same drag-and-drop style they first met in Scratch, now controlling real electronics.</p>
+<p>By Build Week, your child downloads their programme onto a real Arduino, wires up the hardware, and presents a working, programmed project.</p>
+<p><strong>By the end of Arduino Builder, your child will be able to:</strong></p>
+<ul>
+<li>Recall all the Level 1 components and circuits, and use TinkerCAD confidently</li>
+<li>Understand binary and hexadecimal — how computers count — and why it matters</li>
+<li>Explain what a microcontroller is and identify the Arduino Uno's key pins</li>
+<li>Write block programmes using on/off (HIGH/LOW), loops, waits, if/then/else decisions and variables</li>
+<li>Programme a buzzer to play tones, melodies, alarms and sirens</li>
+<li>Move a servo motor to precise angles</li>
+<li>Use a motion sensor (PIR) to trigger automatic responses</li>
+<li>Read a temperature sensor (TMP36) and build alerts that react to hot and cold</li>
+<li>Build a PIN code entry system, automatic traffic lights, an intruder alarm and a weather station</li>
+<li>Upload their programme to a physical Arduino and present their finished project</li>
+</ul>
+<hr/>
+<h2 id="week-1-recap-binary-hex-and-meeting-the-arduino">Week 1 — Recap, Binary &amp; Hex, and Meeting the Arduino</h2>
+<p><strong>What your child will learn and build:</strong> A confidence-boosting recap of Level 1, then two big new ideas. First, how computers count in binary (only 0s and 1s) and hexadecimal — your child will show numbers 0–15 on four LEDs. Then the star of the level: the Arduino itself. Your child tours its pins, and writes and simulates their very first Arduino programme — blinking a light.</p>
+<p><strong>Learning objectives — your child will learn to:</strong>
+<img alt="The Arduino Uno R3 — the programmable brain of Level 2" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/arduino-uno.jpg"/></p>
+<p><em>Photo: SparkFun Electronics, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg">Wikimedia Commons</a></em></p>
+<p><img alt="Diagram of the Arduino Uno: USB port, reset button, microcontroller chip, digital pins, analog inputs and power pins" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/arduino-pins.svg"/></p>
+<p><img alt="Infographic: four LEDs showing 13 in binary — 1101" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/binary-leds.svg"/></p>
+<ul>
+<li>Name all the Level 1 components and recall how each is used</li>
+<li>Rebuild familiar Level 1 circuits in TinkerCAD</li>
+<li>Explain that computers count in binary, and convert small numbers between decimal, binary and hexadecimal</li>
+<li>See how binary connects directly to electronics: on = 1, off = 0</li>
+<li>Explain what a microcontroller is and how it differs from a plain circuit component</li>
+<li>Identify the Arduino Uno's power, digital, analogue and PWM pins</li>
+<li>Write and simulate a first block programme: blinking an LED</li>
+</ul>
+<p><strong>Sessions at a glance:</strong></p>
+<ul>
+<li><strong>Session 1 — Level 1 Recap:</strong> component quiz, TinkerCAD rebuild challenges, and a preview of amazing Arduino projects.</li>
+<li><strong>Session 2 — Binary &amp; Hexadecimal: How Computers Count:</strong> counting with only two "fingers", and an LED binary counter.</li>
+<li><strong>Session 3 — Introduction to the Arduino:</strong> the Scratch bridge activity, the anatomy of the Uno, and the first blink programme.</li>
+</ul>
+<h3 id="knowledge-check">Knowledge Check</h3>
+<p><em>Source: Level 2 question banks, Days 1–3, plus Q4 written from this week's learning objectives.</em></p>
+<p><strong>Q1. What is a microcontroller?</strong>
+- A) A type of battery
+- B) A small programmable computer on a chip
+- C) A wire connector for circuits
+- D) A type of resistor</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Correct! A microcontroller is a tiny computer on a single chip — it is the Arduino's brain, reading inputs, making decisions and controlling outputs.</p>
+</details>
+<p><strong>Q2. Which function runs FOREVER after the Arduino starts?</strong>
+- A) setup()
+- B) loop()
+- C) main()
+- D) repeat()</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — That's right — setup() runs once when the Arduino wakes up, then loop() repeats forever, which is how your board keeps checking its inputs and responding.</p>
+</details>
+<p><strong>Q3. What does digitalWrite(13, HIGH) do?</strong>
+- A) Sets pin 13 to 0V
+- B) Sets pin 13 to 5V (on)
+- C) Reads pin 13
+- D) Resets the Arduino</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Well done! HIGH means the pin is switched on at 5 volts — that is what makes the LED on pin 13 light up.</p>
+</details>
+<p><strong>Q4. What is the binary number 1010 as an ordinary (decimal) number?</strong>
+- A) 8
+- B) 10
+- C) 12
+- D) 1010</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Great counting! Binary 1010 = 8 + 2 = 10. Each binary digit is worth double the one before it — 1, 2, 4, 8 — so just add up the columns that hold a 1.</p>
+</details>
+<h2 id="week-2-block-programming-fundamentals">Week 2 — Block Programming Fundamentals</h2>
+<p><strong>What your child will learn and build:</strong> This is the core programming week. Your child learns to switch pins on and off with code, loop actions forever, and time everything precisely — building an automatic traffic light that runs itself. Then buttons become <em>inputs</em>: the Arduino starts making decisions with if/then/else logic and remembering values in variables, ending with a working <strong>PIN code entry system</strong> that grants or denies access, just like an ATM.</p>
+<p><strong>Learning objectives — your child will learn to:</strong></p>
+<ul>
+<li>Use "set pin to HIGH/LOW" blocks to control LEDs</li>
+<li>Understand "on start" (runs once) versus "forever" (loops continuously), and use wait blocks for timing</li>
+<li>Control several LEDs at once, in sequence and in patterns</li>
+<li>Wire multiple LEDs on a breadboard with shared power rails</li>
+<li>Build an automated traffic light sequence with precise timing — and a pedestrian crossing button</li>
+<li>Read a push button as an input and respond with if/then/else logic</li>
+<li>Use variables to count and store values</li>
+<li>Build a PIN code system and use the Serial Monitor to display messages from their programme</li>
+</ul>
+<p><strong>Sessions at a glance:</strong></p>
+<ul>
+<li><strong>Session 4 — HIGH/LOW, Loops &amp; Multiple LED Control:</strong> blinking patterns, alternating lights and a four-LED chase.</li>
+<li><strong>Session 5 — Automated Traffic Lights &amp; Breadboard Mastery:</strong> the self-running traffic light, plus a pedestrian button that forces red.</li>
+<li><strong>Session 6 — Inputs, Variables &amp; the PIN Code System:</strong> buttons as inputs, counting presses, and access granted or denied.</li>
+</ul>
+<h3 id="knowledge-check-2">Knowledge Check</h3>
+<p><em>Source: Level 2 question banks, Days 1–4.</em></p>
+<p><strong>Q1. What does digitalRead() return when a button connected with a pull-down resistor is NOT pressed?</strong>
+- A) HIGH
+- B) LOW
+- C) 512
+- D) ERROR</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Correct — with a pull-down resistor fitted, an unpressed button reads LOW (0 volts). Pressing the button connects the pin to 5V and it reads HIGH.</p>
+</details>
+<p><strong>Q2. Why is a pull-down resistor used with a pushbutton?</strong>
+- A) To make the LED brighter
+- B) To prevent the input pin from floating at a random voltage
+- C) To slow down the button
+- D) To increase current</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Exactly! Without a pull-down resistor the input pin “floats” and picks up random electrical noise. The resistor holds it firmly at 0V until the button is pressed.</p>
+</details>
+<p><strong>Q3. A for loop: for(int i=0; i&lt;6; i++). How many times does it run?</strong>
+- A) 5
+- B) 6
+- C) 7
+- D) 4</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Well done — the loop starts at i = 0 and keeps going while i is less than 6, so it runs for i = 0, 1, 2, 3, 4, 5: six times in total.</p>
+</details>
+<p><strong>Q4. What does delay(1000) do in an Arduino sketch?</strong>
+- A) Runs the programme 1000 times
+- B) Pauses the programme for 1 second
+- C) Speeds up the loop by 1000
+- D) Delays the upload</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — That's right — delay() counts in milliseconds, and 1000 milliseconds is exactly 1 second.</p>
+</details>
+<h2 id="week-3-sensors-actuators-sound-motion-temperature">Week 3 — Sensors &amp; Actuators: Sound, Motion &amp; Temperature</h2>
+<p><strong>What your child will learn and build:</strong> Circuits that sense the world and act on it. Your child programmes the buzzer to play real musical notes, sirens and a three-key piano; moves a servo motor to exact angles; and meets two sensors — the PIR, which detects a person moving, and the TMP36, which measures temperature. By the end of the week they can build systems that react automatically: an intruder alarm, motion-activated lights, a thermometer and a temperature alarm. Then each team chooses its Build Week project and writes its plan.</p>
+<p><strong>Learning objectives — your child will learn to:</strong>
+<img alt="A Tower Pro SG90 servo motor, which moves to precise angles" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/servo-motor.jpg"/></p>
+<p><em>Photo: Suyash Dwivedi, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Tower_Pro_SG90_micro_servo_motor.jpg">Wikimedia Commons</a></em></p>
+<p><img alt="A PIR motion sensor module — it detects a person moving" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/pir-sensor.jpg"/></p>
+<p><em>Photo: Lethalattraction, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:PIR-inexpensive.jpg">Wikimedia Commons</a></em></p>
+<p><img alt="A TMP36 temperature sensor" loading="lazy" src="https://raw.githubusercontent.com/shyakaster/codeimpact-curriculum/main/images/tmp36-temperature-sensor.jpg"/></p>
+<p><em>Photo: oomlout, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Temperature_Sensor_(TMP36).jpg">Wikimedia Commons</a></em></p>
+<ul>
+<li>Generate sounds at chosen frequencies and durations, and link pitch to frequency</li>
+<li>Create a police siren, sound effects and a tone piano, combining sound with lights</li>
+<li>Explain how a servo motor moves to precise angles, and wire one correctly</li>
+<li>Explain how a PIR sensor detects movement using infrared</li>
+<li>Build circuits where motion triggers a buzzer, a light or a servo</li>
+<li>Connect a temperature sensor, read its value and convert it to degrees Celsius</li>
+<li>Build threshold alerts — different responses for too hot, too cold and just right</li>
+<li>Choose a Build Week project and produce a written circuit and programme plan</li>
+</ul>
+<p><strong>Sessions at a glance:</strong></p>
+<ul>
+<li><strong>Session 7 — The Piezo Buzzer: Tones, Melodies &amp; Sound Effects:</strong> cricket sounds, a police siren with flashing lights, and a button piano.</li>
+<li><strong>Session 8 — Servo Motors &amp; PIR Motion Detection:</strong> sweeping servos, button-controlled angles, and motion-triggered responses.</li>
+<li><strong>Session 9 — Temperature Sensor, Project Briefing &amp; Group Formation:</strong> a live thermometer, temperature alarms, the mega-quiz, and project planning.</li>
+</ul>
+<h3 id="knowledge-check-3">Knowledge Check</h3>
+<p><em>Source: Level 2 question banks, Days 5–6, plus Q4 written from this week's learning objectives.</em></p>
+<p><strong>Q1. Higher frequency values produce:</strong>
+- A) Lower pitch sounds
+- B) Higher pitch sounds
+- C) Louder sounds
+- D) Quieter sounds</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Correct! Frequency is how fast the buzzer vibrates each second — more vibrations per second means a higher-pitched sound.</p>
+</details>
+<p><strong>Q2. What is the key difference between a servo motor and a regular DC motor?</strong>
+- A) Servo motors spin faster
+- B) Servo motors move to a precise angle and hold it; DC motors spin freely
+- C) Servo motors use less power
+- D) Servo motors are louder</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Spot on. A DC motor simply spins freely, but a servo is told an exact angle and holds its position there — perfect for doors, locks and robot arms.</p>
+</details>
+<p><strong>Q3. What does myServo.write(90) do?</strong>
+- A) Rotates servo at 90 RPM
+- B) Moves servo to 90° (centre position)
+- C) Sets speed to 90%
+- D) Vibrates servo 90 times</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Yes! write(90) parks the servo in the middle of its 0–180° range — the perfect starting position before you aim it anywhere else.</p>
+</details>
+<p><strong>Q4. How does a PIR sensor detect a person moving?</strong>
+- A) It listens for footsteps
+- B) It senses changes in infrared heat from the person's body
+- C) It takes a photograph of the room
+- D) It measures how loud the room is</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Exactly right! PIR stands for Passive Infrared — the sensor watches the invisible heat pattern in front of it, and when that pattern changes because someone moved, it triggers. That is how automatic lights and intruder alarms “see” you.</p>
+</details>
+<h2 id="week-4-build-week-at-the-national-ict-innovation-hub">Week 4 — Build Week at the National ICT Innovation Hub</h2>
+<p><strong>What your child will learn and build:</strong> Everything moves from screen to reality. Your child sets up the Arduino IDE on a laptop, transfers their TinkerCAD programme to a real Arduino Uno, builds and debugs the physical circuit, constructs an enclosure — and presents the finished project to you on the final day.</p>
+<p><strong>Sessions at a glance:</strong></p>
+<ul>
+<li><strong>Days 10–11 — Arduino IDE Setup, Circuit Building &amp; Code Upload:</strong> installing the software, uploading code to real hardware, assembling and troubleshooting the circuit, and building the enclosure.</li>
+<li><strong>Day 12 — Project Presentations &amp; Graduation:</strong> the family showcase, a plain-English walkthrough of each project's code, audience questions, and the Level 2 Completion Certificate ceremony — plus a preview of Level 3.</li>
+</ul>
+<h2 id="the-build-week-projects">The Build Week projects</h2>
+<p>Each team selects one of these ten projects. Every project needs a working circuit <strong>and</strong> a working programme running on the Arduino:</p>
+<ol>
+<li><strong>Automated Changing Traffic Lights</strong> — it knows when to change, no human required.</li>
+<li><strong>Access PIN Code Entry System</strong> — only the right sequence opens the gate.</li>
+<li><strong>Tone Melody Piano</strong> — an instrument where your child programmed every note.</li>
+<li><strong>Police Siren with Light Effects</strong> — alternating tones with red and blue lights in sync.</li>
+<li><strong>PIR Intruder Alert System</strong> — detects movement and raises the alarm automatically.</li>
+<li><strong>Motion Activated Lights</strong> — walk in, lights on; leave, and they turn themselves off.</li>
+<li><strong>Motion Activated Automatic Door</strong> — wave a hand and the door opens by itself.</li>
+<li><strong>Simple Thermometer</strong> — real temperature, displayed live.</li>
+<li><strong>Temperature Alarm Circuit</strong> — too hot or too cold, the circuit says so immediately.</li>
+<li><strong>Simple Weather Station</strong> — hot, moderate or cold, shown at a glance.</li>
+</ol>
+<h3 id="knowledge-check-4">Knowledge Check</h3>
+<p><em>Source: Level 2 question banks, Days 10–12.</em></p>
+<p><strong>Q1. What is pseudocode?</strong>
+- A) Broken code that doesn't compile
+- B) A secret coding language
+- C) Plain English descriptions of programme logic written before actual code
+- D) Code that runs on Python</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — Correct — pseudocode is your plan written in plain English before you touch real code. Planning first means fewer bugs and much less head-scratching during Build Week.</p>
+</details>
+<p><strong>Q2. What is the first thing to check when a circuit is not working?</strong>
+- A) Rewrite all the code
+- B) Check all physical wire connections against the schematic
+- C) Buy new components
+- D) Change the power supply</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — That's the golden rule of debugging: check the physical connections first. Most “mystery faults” turn out to be a single loose wire.</p>
+</details>
+<p><strong>Q3. What are the five presentation evaluation criteria for the Build Week showcase?</strong>
+- A) Speed, accuracy, creativity, cost, size
+- B) Circuit understanding, code explanation, live demo, real-world application, future vision
+- C) Neatness, complexity, originality, team size, time taken
+- D) Soldering, schematic, upload speed, sensor count, LED count</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Well done — those five criteria are your presentation checklist. Cover all five at the showcase and you will shine.</p>
+</details>
+<p><strong>Q4. What should a good presentation dry run test?</strong>
+- A) Only the live demo
+- B) Circuit explanation, code walkthrough, live demo, real-world application, and future vision — all five elements
+- C) Only the slides
+- D) Only the team introduction</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Exactly — a good dry run rehearses everything: the circuit explanation, the code walkthrough, the live demo and your questions practice. It is how good presenters make the real day feel easy.</p>
+</details>
+<hr/>
+<h2 id="how-projects-are-judged">How projects are judged</h2>
+<p>Showcase assessment covers five criteria, including explaining the code in plain English and demonstrating the project live — see the <a href="project-rubrics.html">Project Rubrics</a> page.</p>
+<p><strong>Next step:</strong> <a href="level-3-advanced-maker.html">Level 3 — Advanced Maker</a>, where your child builds genuine security and smart systems.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a class="cta" href="https://codeimpact.co">Explore programmes at codeimpact.co</a></p>
+    <p>Questions? Message us on WhatsApp: <a href="https://wa.me/256747785964">+256 747 785964</a></p>
+    <p class="fine">Code Impact — Empowering Young Minds Through Technology</p>
+  </div>
+</footer>
+</body>
+</html>
