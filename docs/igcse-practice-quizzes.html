@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IGCSE Practice Quizzes | Code Impact Curriculum</title>
+<meta name="description" content="Free IGCSE and O Level Computer Science practice quizzes: five multiple-choice questions on each of the ten Cambridge topics, with the answers hidden until you try them — 50 questions in all.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand">Code Impact</p>
+    <p class="tagline">Empowering Young Minds Through Technology</p>
+  </div>
+</header>
+<nav class="site-nav" aria-label="Curriculum">
+  <div class="wrap">
+    <ul><li><a href="index.html">Home</a></li><li><a href="level-1-fundamentals.html">Level 1 Fundamentals</a></li><li><a href="level-2-arduino-builder.html">Level 2 Arduino Builder</a></li><li><a href="level-3-advanced-maker.html">Level 3 Advanced Maker</a></li><li><a href="project-rubrics.html">Project Rubrics</a></li><li><a href="igcse-computer-science.html" class="active" aria-current="page">IGCSE Computer Science</a></li></ul>
+  </div>
+</nav>
+<main class="wrap content">
+<h1>IGCSE Practice Quizzes</h1><nav aria-label="On this page" class="toc"><h2>On this page</h2><ul><li><a href="#topic-1-data-representation">Topic 1 — Data Representation</a></li><li><a href="#topic-2-data-transmission">Topic 2 — Data Transmission</a></li><li><a href="#topic-3-hardware">Topic 3 — Hardware</a></li><li><a href="#topic-4-software">Topic 4 — Software</a></li><li><a href="#topic-5-the-internet-and-its-uses">Topic 5 — The Internet and Its Uses</a></li><li><a href="#topic-6-automated-and-emerging-technologies">Topic 6 — Automated and Emerging Technologies</a></li><li><a href="#topic-7-algorithm-design-and-problem-solving">Topic 7 — Algorithm Design and Problem-Solving</a></li><li><a href="#topic-8-programming">Topic 8 — Programming</a></li><li><a href="#topic-9-databases">Topic 9 — Databases</a></li><li><a href="#topic-10-boolean-logic">Topic 10 — Boolean Logic</a></li><li><a href="#how-did-you-do">How did you do?</a></li></ul></nav>
+<p><strong>Five multiple-choice questions on each of the ten Cambridge topics — IGCSE (0478) and O Level (2210)</strong></p>
+<p>Try each question before you open the answer. These quizzes cover the whole syllabus, so they are also a quick diagnostic: the topics where you drop marks are the topics to revise first. They go with our <a href="igcse-computer-science.html">IGCSE &amp; O Level Computer Science coaching</a> page.</p>
+<hr />
+<h2 id="topic-1-data-representation">Topic 1 — Data Representation</h2>
+<p><strong>Q1. What is the denary number 45 in binary?</strong>
+- A) 0010 1100
+- B) 0010 1101
+- C) 0011 0101
+- D) 0010 1110</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — 45 = 32 + 8 + 4 + 1, so the 32, 8, 4 and 1 columns hold a 1: 0010 1101.</p>
+</details>
+<p><strong>Q2. What is the hexadecimal value of the binary number 1111 1010?</strong>
+- A) AF
+- B) F9
+- C) FA
+- D) EA</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — Split the binary into two groups of four: 1111 = F and 1010 = A, giving FA.</p>
+</details>
+<p><strong>Q3. A black-and-white image uses 1 bit per pixel. How many bytes are needed to store a 16 × 16 pixel image?</strong>
+- A) 256 bytes
+- B) 128 bytes
+- C) 16 bytes
+- D) 32 bytes</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — 16 × 16 = 256 pixels = 256 bits. Divide by 8 bits per byte: 32 bytes.</p>
+</details>
+<p><strong>Q4. A mono sound clip is sampled at 44,100 samples per second with a sample resolution of 16 bits. What is the file size of a 2-second clip?</strong>
+- A) 705,600 bits
+- B) 1,411,200 bits
+- C) 88,200 bits
+- D) 2,822,400 bits</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — File size = sample rate × sample resolution × duration = 44,100 × 16 × 2 = 1,411,200 bits.</p>
+</details>
+<p><strong>Q5. Which character set can represent text from many different world languages, using a variable number of bytes per character?</strong>
+- A) ASCII
+- B) BCD
+- C) Unicode
+- D) Hexadecimal</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — Unicode was designed to cover the characters of the world's languages; ASCII only covers a small, mainly English, character set.</p>
+</details>
+<hr />
+<h2 id="topic-2-data-transmission">Topic 2 — Data Transmission</h2>
+<p><strong>Q1. In serial transmission, how are the bits of data sent?</strong>
+- A) All at the same time along several wires
+- B) One after another along a single wire
+- C) In both directions at once
+- D) Only when the receiver asks</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Serial sends bits one at a time down a single channel; parallel sends several bits simultaneously along multiple wires.</p>
+</details>
+<p><strong>Q2. Which transmission method allows data to travel in both directions at the same time?</strong>
+- A) Simplex
+- B) Half-duplex
+- C) Serial
+- D) Full-duplex</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — Full-duplex allows simultaneous two-way communication, like a phone call. Half-duplex allows both directions but only one at a time; simplex is one direction only.</p>
+</details>
+<p><strong>Q3. A parity check may fail to detect an error when…</strong>
+- A) exactly one bit has changed
+- B) two bits have changed
+- C) no bits have changed
+- D) the parity bit itself is checked</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — If two bits flip, the number of 1 bits keeps the same parity, so the check passes even though the data is wrong. This is parity's known weakness.</p>
+</details>
+<p><strong>Q4. In ARQ (Automatic Repeat Request), what happens if the receiver detects an error, or the data does not arrive before the timeout?</strong>
+- A) The receiver corrects the data itself
+- B) The connection is closed permanently
+- C) The receiver asks for the data to be retransmitted
+- D) The checksum is ignored</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — ARQ relies on acknowledgements: if the receiver finds an error it does not acknowledge the data, and the sender transmits it again.</p>
+</details>
+<p><strong>Q5. Why is serial transmission usually preferred to parallel transmission over long distances?</strong>
+- A) Serial cables are always cheaper to repair
+- B) Parallel data suffers from skew — bits sent together arrive at different times
+- C) Serial transmission cannot lose data
+- D) Parallel transmission only works inside a computer case</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Over long distances the bits travelling along parallel wires drift out of step (skew), so they can no longer be read as one value. Serial avoids the problem.</p>
+</details>
+<hr />
+<h2 id="topic-3-hardware">Topic 3 — Hardware</h2>
+<p><strong>Q1. Which part of the computer carries out the fetch–execute cycle?</strong>
+- A) RAM
+- B) The CPU (Central Processing Unit)
+- C) The hard disk drive
+- D) The power supply</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — The CPU repeatedly fetches an instruction from memory, decodes it and executes it — millions to billions of times per second.</p>
+</details>
+<p><strong>Q2. Which CPU register holds the address of the next instruction to be fetched?</strong>
+- A) The Accumulator
+- B) The Memory Data Register
+- C) The Current Instruction Register
+- D) The Program Counter</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — The Program Counter always points at the next instruction; its value is copied to the Memory Address Register at the start of each cycle.</p>
+</details>
+<p><strong>Q3. Which of these is an input device?</strong>
+- A) Microphone
+- B) Monitor
+- C) Speaker
+- D) Printer</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — A microphone sends data into the computer. Monitors, speakers and printers are all output devices — they present data to the user.</p>
+</details>
+<p><strong>Q4. Which storage device is non-volatile and has no moving parts?</strong>
+- A) RAM
+- B) Hard disk drive (HDD)
+- C) Solid state drive (SSD)
+- D) Cache memory</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — An SSD stores data in flash memory chips: it keeps data without power (non-volatile) and has nothing that spins or moves, unlike an HDD.</p>
+</details>
+<p><strong>Q5. A temperature sensor in a greenhouse produces an analogue signal. Which device converts it so the microprocessor can use it?</strong>
+- A) An actuator
+- B) A DAC (digital-to-analogue converter)
+- C) A hard disk
+- D) An ADC (analogue-to-digital converter)</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — Computers work with digital values, so an ADC converts the sensor's continuously varying analogue signal into digital data. A DAC does the reverse job.</p>
+</details>
+<hr />
+<h2 id="topic-4-software">Topic 4 — Software</h2>
+<p><strong>Q1. What is the main job of an operating system?</strong>
+- A) To translate programs into machine code
+- B) To manage the computer's hardware and provide a platform for other software
+- C) To check documents for spelling errors
+- D) To connect the computer to the internet</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — The operating system manages memory, files, devices and users, provides the user interface, and lets application software run.</p>
+</details>
+<p><strong>Q2. A compiler…</strong>
+- A) translates and executes a program one line at a time
+- B) converts analogue signals to digital
+- C) translates the whole source code into machine code before the program is run
+- D) only works with assembly language</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — A compiler translates the entire program first, producing an executable file. An interpreter translates and executes line by line instead.</p>
+</details>
+<p><strong>Q3. Which of these is utility software?</strong>
+- A) Antivirus software
+- B) A word processor
+- C) A web browser
+- D) A spreadsheet</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — Utilities are small programs that maintain and protect the computer — antivirus, defragmentation, compression and backup tools. The others are application software.</p>
+</details>
+<p><strong>Q4. Before the CPU can execute a program written in a high-level language, the program must be translated into…</strong>
+- A) pseudocode
+- B) machine code
+- C) a flowchart
+- D) hexadecimal</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — The CPU can only execute machine code (binary instructions). Translators — compilers, interpreters and assemblers — exist to produce it.</p>
+</details>
+<p><strong>Q5. Software written for one customer's exact requirements, and no one else's, is called…</strong>
+- A) off-the-shelf software
+- B) open source software
+- C) generic software
+- D) bespoke software</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — Bespoke software is tailor-made for a single user or organisation: a perfect fit, but expensive and slow to develop compared with off-the-shelf packages.</p>
+</details>
+<hr />
+<h2 id="topic-5-the-internet-and-its-uses">Topic 5 — The Internet and Its Uses</h2>
+<p><strong>Q1. The Domain Name Service (DNS) is used to…</strong>
+- A) encrypt web pages
+- B) convert a domain name (such as a website's address) into its IP address
+- C) store a user's browsing history
+- D) speed up a computer's processor</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — When you type a web address, a DNS server looks up the matching IP address so your browser knows which server to contact.</p>
+</details>
+<p><strong>Q2. Which protocol transfers web pages securely, encrypting the data between browser and server?</strong>
+- A) FTP
+- B) SMTP
+- C) HTTPS
+- D) POP3</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — HTTPS is HTTP with encryption (SSL/TLS) added. FTP moves files, and SMTP and POP3 are email protocols.</p>
+</details>
+<p><strong>Q3. A cookie is…</strong>
+- A) a small text file a website stores on the user's computer
+- B) a type of computer virus
+- C) a part of the computer's firewall
+- D) a backup copy of a web page</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — Cookies remember things like login sessions and preferences. They are data files, not programs — but they can be used to track browsing habits.</p>
+</details>
+<p><strong>Q4. A digital certificate is used to…</strong>
+- A) prove the identity of a website and enable a secure connection
+- B) guarantee a website loads quickly
+- C) store the user's passwords
+- D) show that a website has no advertisements</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — Certificates are issued by trusted certificate authorities and confirm that a website is genuinely who it claims to be, so the browser can set up an encrypted connection.</p>
+</details>
+<p><strong>Q5. In a blockchain, transaction data is stored…</strong>
+- A) on one central server owned by a bank
+- B) only on the computer of the person who made the payment
+- C) in blocks linked together and copied across many computers in the network
+- D) in a single spreadsheet</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — A blockchain is a distributed ledger: every block links to the one before it, and copies are held across the network, which makes past records very hard to alter.</p>
+</details>
+<hr />
+<h2 id="topic-6-automated-and-emerging-technologies">Topic 6 — Automated and Emerging Technologies</h2>
+<p><strong>Q1. Every automated system follows the same three stages, in order. They are…</strong>
+- A) sensor, printer, screen
+- B) input, process, output
+- C) keyboard, CPU, monitor
+- D) save, load, print</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Sensors provide the input, a microprocessor processes it (usually by comparing it with pre-set values), and actuators or other devices produce the output.</p>
+</details>
+<p><strong>Q2. Which is an advantage of using robots on a factory production line?</strong>
+- A) They can work consistently on repetitive tasks without tiring
+- B) They make creative decisions like experienced workers
+- C) They never need maintenance
+- D) They are always cheap to buy</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — Robots don't get tired, bored or injured by repetitive work, and they repeat tasks with consistent accuracy. They do, however, need maintenance and can be expensive to install.</p>
+</details>
+<p><strong>Q3. In an automated greenhouse system, the microprocessor compares the sensor readings with…</strong>
+- A) yesterday's weather forecast
+- B) readings from other greenhouses
+- C) pre-set values stored in the system
+- D) the time of day only</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — The system acts when a reading falls outside its pre-set range — for example, switching on heaters if the temperature drops below the stored minimum.</p>
+</details>
+<p><strong>Q4. Which statement best describes Artificial Intelligence (AI)?</strong>
+- A) Any program that uses a sensor
+- B) Software that simulates human intelligence, for example learning from data or recognising speech
+- C) A robot with arms and legs
+- D) A faster type of microprocessor</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — AI is about machines performing tasks that normally need human intelligence — learning, reasoning, recognising patterns, images and speech. AI does not have to involve a robot at all.</p>
+</details>
+<p><strong>Q5. Which is a disadvantage of introducing an automated system?</strong>
+- A) It reduces human error
+- B) It can work 24 hours a day
+- C) It is more accurate than manual methods
+- D) It can be expensive to set up, and staff may lose jobs or need retraining</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — Automation usually costs a lot to install and maintain, and it changes people's jobs — both points examiners expect you to be able to discuss, not just the benefits.</p>
+</details>
+<hr />
+<h2 id="topic-7-algorithm-design-and-problem-solving">Topic 7 — Algorithm Design and Problem-Solving</h2>
+<p><strong>Q1. In a flowchart, which symbol is used for a decision?</strong>
+- A) A rectangle
+- B) A parallelogram
+- C) A diamond
+- D) A terminator (rounded rectangle)</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — The diamond holds a question with two exits (Yes/No). Rectangles are processes, parallelograms are input/output, and terminators mark the start and end.</p>
+</details>
+<p><strong>Q2. Test data that sits right at the edge of the acceptable range is called…</strong>
+- A) normal data
+- B) abnormal data
+- C) extreme (boundary) data
+- D) live data</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — Extreme/boundary data tests the exact limits — for example, testing a mark of 0 and a mark of 100 in a system that accepts marks from 0 to 100.</p>
+</details>
+<p><strong>Q3. A trace table is used to…</strong>
+- A) record how the values of variables change as an algorithm is followed step by step
+- B) draw the screens of a program
+- C) store data permanently for a database
+- D) convert a flowchart into code automatically</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — Each row of a trace table is one step through the algorithm, and each column is a variable (plus any output). Trace tables find logic errors and show an algorithm's purpose.</p>
+</details>
+<p><strong>Q4. A linear search finds an item by…</strong>
+- A) repeatedly halving the list
+- B) checking items one by one from the start until the item is found or the list ends
+- C) sorting the list first
+- D) jumping straight to the middle item</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Linear search is simple and works on any list, sorted or not. Halving the list describes binary search, which needs sorted data.</p>
+</details>
+<p><strong>Q5. A program only accepts a month number from 1 to 12. Checking an input against this rule is a…</strong>
+- A) length check
+- B) type check
+- C) presence check
+- D) range check</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — A range check makes sure a value lies between a minimum and a maximum. (A check that a value comes from a fixed list of allowed values is called a lookup check.)</p>
+</details>
+<hr />
+<h2 id="topic-8-programming">Topic 8 — Programming</h2>
+<p><strong>Q1. Which loop is the best choice when the number of repetitions is known in advance?</strong>
+- A) WHILE … DO … ENDWHILE
+- B) REPEAT … UNTIL
+- C) FOR … TO … NEXT
+- D) IF … THEN … ELSE</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — A FOR loop counts through a fixed number of repetitions. WHILE and REPEAT loops are condition-controlled — you use them when you don't know in advance how many times the loop will run.</p>
+</details>
+<p><strong>Q2. What does the pseudocode statement <code>Score ← Score + 1</code> do?</strong>
+- A) Tests whether Score is greater than 1
+- B) Declares a constant called Score
+- C) Increases the value stored in Score by 1
+- D) Outputs the value of Score</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — The new value of Score is worked out from its old value, then stored back. This pattern is called <strong>counting</strong> — examiners look for it constantly.</p>
+</details>
+<p><strong>Q3. An array is declared as <code>DECLARE Names : ARRAY[1:10] OF STRING</code>. The numbers 1 and 10 are…</strong>
+- A) the first and last names stored
+- B) the lower and upper bounds — the range of the array's indexes
+- C) two variables
+- D) the number of dimensions</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — The array has ten elements, reached through the indexes 1 to 10. Each element holds one STRING.</p>
+</details>
+<p><strong>Q4. Which data type is most suitable for storing whether a door is open or closed, as TRUE or FALSE?</strong>
+- A) INTEGER
+- B) REAL
+- C) STRING
+- D) BOOLEAN</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — BOOLEAN stores exactly two possible values, TRUE or FALSE — perfect for anything that can only be in one of two states.</p>
+</details>
+<p><strong>Q5. A function differs from a procedure because a function…</strong>
+- A) cannot take parameters
+- B) always returns a value to the main program
+- C) can only be run once
+- D) is written in machine code</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Both can take parameters, but a function returns a value (declared with RETURNS), while a procedure carries out a task without returning one.</p>
+</details>
+<hr />
+<h2 id="topic-9-databases">Topic 9 — Databases</h2>
+<p><strong>Q1. In a database table, each row represents one…</strong>
+- A) field
+- B) file
+- C) record
+- D) primary key</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — A record is one complete set of data about a single person or thing. The columns are the fields, and the whole collection of records forms the file (table).</p>
+</details>
+<p><strong>Q2. A primary key must be…</strong>
+- A) a number
+- B) unique for every record in the table
+- C) the first field in the table
+- D) the longest field</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — The primary key identifies each record, so no two records may share the same value — that's why things like student IDs and product codes are used.</p>
+</details>
+<p><strong>Q3. Which SQL query lists the names of all students older than 15, in alphabetical order?</strong>
+- A) <code>SELECT Age FROM Students WHERE Name &gt; 15</code>
+- B) <code>GET Name FROM Students IF Age &gt; 15</code>
+- C) <code>SELECT Name FROM Students WHERE Age &gt; 15 ORDER BY Name</code>
+- D) <code>DELETE Name FROM Students WHERE Age &gt; 15</code></p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — SELECT chooses the field, FROM the table, WHERE the condition, and ORDER BY the sorting. (Note the examiner's trap: in a database, the data type for names is "text", not "string".)</p>
+</details>
+<p><strong>Q4. Which field data type is most suitable for storing a telephone number such as 0712 345 678?</strong>
+- A) Integer
+- B) Real
+- C) Boolean
+- D) Text</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: D</strong> — Phone numbers start with a 0 (which an integer would drop) and are never used in calculations, so they are stored as text — a classic exam trap.</p>
+</details>
+<p><strong>Q5. Which SQL query counts how many records are in the Students table?</strong>
+- A) <code>SELECT SUM(*) FROM Students</code>
+- B) <code>SELECT COUNT(*) FROM Students</code>
+- C) <code>SELECT TOTAL FROM Students</code>
+- D) <code>COUNT Students</code></p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — COUNT counts records; SUM adds up the values in a numeric field. Both can be combined with a WHERE condition.</p>
+</details>
+<hr />
+<h2 id="topic-10-boolean-logic">Topic 10 — Boolean Logic</h2>
+<p><strong>Q1. The output of an AND gate is 1 only when…</strong>
+- A) at least one input is 1
+- B) the inputs are different
+- C) both inputs are 1
+- D) both inputs are 0</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: C</strong> — AND needs both inputs to be 1. If either input is 0, the output is 0.</p>
+</details>
+<p><strong>Q2. Which gate produces an output of 1 when its two inputs are different?</strong>
+- A) XOR
+- B) AND
+- C) NAND
+- D) NOR</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: A</strong> — XOR (exclusive OR) gives 1 for inputs 0,1 and 1,0 — but unlike OR, it gives 0 when both inputs are 1.</p>
+</details>
+<p><strong>Q3. What is the output of the expression NOT (A OR B) when A = 1 and B = 0?</strong>
+- A) 1
+- B) 0
+- C) It depends on the circuit
+- D) The expression is invalid</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — Work from the brackets outwards: A OR B = 1 OR 0 = 1, then NOT 1 = 0. (NOT (A OR B) is the NOR operation.)</p>
+</details>
+<p><strong>Q4. A NAND gate is equivalent to…</strong>
+- A) an OR gate followed by a NOT gate
+- B) an AND gate followed by a NOT gate
+- C) a NOT gate followed by an XOR gate
+- D) two AND gates in parallel</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — NAND means "NOT AND": it gives the opposite output to AND in every row of the truth table. NOR is OR followed by NOT.</p>
+</details>
+<p><strong>Q5. For the expression X = A AND (NOT B), what is X when A = 1 and B = 1?</strong>
+- A) 1
+- B) 0
+- C) X cannot be calculated
+- D) X = B</p>
+<details class="knowledge-answer"><summary>Check your answer</summary>
+<p><strong>Correct answer: B</strong> — NOT B = 0, so X = 1 AND 0 = 0. In exam questions, always add a working column for NOT B before combining — it is where the marks are.</p>
+</details>
+<hr />
+<h2 id="how-did-you-do">How did you do?</h2>
+<p>Count your score out of 50, then look at it <strong>topic by topic</strong> — the topics where you dropped marks are where revision time pays off fastest. In our <a href="igcse-computer-science.html">coaching</a>, we do exactly this with a full past paper: grade every topic red, amber or green, then work weakest-first with real exam questions and mark schemes.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a class="cta" href="https://codeimpact.co">Explore programmes at codeimpact.co</a></p>
+    <p>Questions? Message us on WhatsApp: <a href="https://wa.me/256747785964">+256 747 785964</a></p>
+    <p class="fine">Code Impact — Empowering Young Minds Through Technology</p>
+  </div>
+</footer>
+</body>
+</html>
